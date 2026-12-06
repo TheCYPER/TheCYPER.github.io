@@ -50,6 +50,7 @@ npm audit --omit=dev   # Production dependency security audit
 ├── work/                        # Outcome-oriented case studies
 ├── projects/                    # Verified public products and repositories
 ├── writing/                     # Reader label: Notes; canonical stays /writing/
+├── steppe/                      # Standalone bilingual history explainer (tools/steppe/)
 ├── rss.xml
 └── 404.html
 ```
