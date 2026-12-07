@@ -12,6 +12,7 @@ const expectedPublicRoutes = [
   "/research/",
   "/research/ai-animation/",
   "/research/coordinated-autonomy-jazz-jam-companion/",
+  "/steppe/",
   "/work/",
   "/work/animgen-runtime-pose-generation/",
   "/work/kimodo-capability-boundaries/",

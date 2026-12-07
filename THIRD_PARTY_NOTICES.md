@@ -14,6 +14,8 @@ tools and bundled font files, not to Che (Percy) Liu's editorial content.
 | `@fontsource-variable/noto-sans-sc` | Local Simplified Chinese body font | 5.3.0 | SIL Open Font License 1.1 — <https://fontsource.org/fonts/noto-sans-sc> |
 | `@fontsource-variable/noto-serif-sc` | Local Simplified Chinese heading font | 5.3.0 | SIL Open Font License 1.1 — <https://fontsource.org/fonts/noto-serif-sc> |
 | `@fontsource/ibm-plex-mono` | Local metadata and code font | 5.3.0 | SIL Open Font License 1.1 — <https://fontsource.org/fonts/ibm-plex-mono> |
+| `@fontsource/noto-sans-old-turkic` | Local Old Turkic script glyphs on `/steppe/` | 5.3.1 | SIL Open Font License 1.1 — <https://fontsource.org/fonts/noto-sans-old-turkic> |
+| Natural Earth via `world-atlas` | Build-time coastline on `/steppe/` (`tools/steppe/land-path.txt`) | 1:50m, `world-atlas` 2.0.2 | Natural Earth data is public domain — <https://www.naturalearthdata.com/>; `world-atlas` packaging is ISC — <https://github.com/topojson/world-atlas> |
 | Shiki | Build-time code highlighting via Astro | Transitive | MIT — <https://github.com/shikijs/shiki> |
 | sharp | Build-time Open Graph image generation | 0.35.3 | Apache-2.0 — <https://github.com/lovell/sharp> |
 | PDF.js (`pdfjs-dist`) | Build-time CV text and metadata audit | 5.4.624 | Apache-2.0 — <https://github.com/mozilla/pdf.js> |
